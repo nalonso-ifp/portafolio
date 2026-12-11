@@ -1,0 +1,182 @@
+body {background: rgb(118, 213, 234);
+    color: rgb(71, 177, 233);
+    text-align: center;
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-image: url(../img/fondo-blanco-asombrosas-formas-onduladas-flotantes_1048-5286.jpg.avif);
+    background-repeat: no-repeat; 
+    background-size: cover;        
+    background-position: center;   
+    background-attachment: fixed;
+   
+ 
+}
+
+
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 100, 160, 0.3);
+}
+
+h1, h2, menu {
+    width: 960px;
+    margin: auto;
+    padding: 10px 20px 10px 20px;
+   
+    
+}
+h1 {
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: uppercase; 
+     
+}
+.cap {background: rgba(159, 225, 237, 0.552)
+}
+
+.cap, .cos, .peu { 
+    width: 960px;
+    margin: auto;
+     border-radius: 20px;
+    
+}
+
+h2 {
+    font-size: 25px;
+}
+
+.menu {
+    font-size: 16px;
+}
+
+nav {background: rgba(173, 228, 238, 0.552);
+    height: 400px;
+    width: 25%;
+    float: left;
+    border: 1px solid #49eaff;
+    border-radius: 20px;}
+    
+
+main {background: rgba(173, 228, 238, 0.552);
+    width: 50%;
+    float: left;
+    overflow: scroll;
+    height: 400px;
+    border: 1px solid #49eaff;
+ border-radius: 20px;}
+
+aside {background:rgba(173, 228, 238, 0.552);
+    height: 400px;
+    width: 24%;
+    float: left; 
+    border: 1px solid #49eaff;
+ border-radius: 20px;  }
+
+.cos 
+
+img {
+    width: 100%;
+    height: 300px;
+    background: grey;
+
+}
+
+h3 {font-size: 24px;
+    font-weight: 700;}
+
+p {text-align: justify;}
+
+article {
+    margin-bottom: 48px;
+}
+
+li {list-style-type: none;}
+
+a {margin: 5px;
+text-decoration: none;
+}
+
+a:hover {
+  color: #f30606; }
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 9999;
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 3px,
+        #001a3025 4px
+    );
+}
+
+
+h1:hover {
+    animation: interferencia 0.25s steps(2) 3;
+}
+
+@keyframes interferencia {
+    0% {
+        text-shadow: 3px 0 cyan;
+        transform: translateX(0);
+    }
+    25% {
+        text-shadow: -3px 0 magenta;
+        transform: translateX(2px);
+    }
+    50% {
+        text-shadow: 3px 0 cyan;
+        transform: translateX(-2px);
+    }
+    100% {
+        text-shadow: none;
+        transform: translateX(0);
+    }
+}
+
+
+.carga {
+    height: 12px;
+    border: 1px solid #49eaff;
+    padding: 2px;
+    background: #03131d;
+}
+
+.progreso {
+    height: 100%;
+    background: #49eaff;
+    box-shadow: 0 0 12px #49eaff;
+    animation: cargar 4s ease-in-out infinite;
+}
+
+@keyframes cargar {
+    0% { width: 0%; }
+    70%, 100% { width: 100%; }
+}
+
+
+nav::before {
+    content: "NAVIGATION SYSTEM // 01";
+    display: block;
+    color: #fe0404;
+    font-family: monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    padding: 10px;
+    border-bottom: 1px solid #49eaff66;
+}
+
+aside::before {
+    content: "SYSTEM STATUS // ONLINE";
+    display: block;
+    color: #fb0303;
+    font-family: monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    padding: 10px;
+}

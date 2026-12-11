@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+.logo {
+    width: 200px;
+    height: 200px;
+    background: rgb(10, 32, 52);
+    border-radius: 20%;
+    color:rgb(82, 160, 216);
+    font-size: 112px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 3px 3px 3px black;
+    line-height: 200px;
+    margin: auto;
+}
+
+.filtres {
+    width: 1100px;
+    margin: auto;
+}
+
+.efecte {
+    width: 200px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    float: left;
+}
+
+img {
+    width: 200px;
+}
+
+h1 {
+    background: grey;
+}
+
+.desenfocar img{
+    filter: blur(4px);
+}
+.grisos img {
+    filter: grayscale(80%);
+}
+
+.ombra img{
+filter: drop-shadow(10px 10px 10px rgb(226, 6, 168))
+}
+
+.Sèpia img {
+    filter: sepia(100%);
+}
+
+.lluminositat img {
+filter: brightness(200%);
+}
+
+.Contrast img {
+filter: contrast(50%);
+}
+.To img {
+filter: hue-rotate(90deg);
+}
+
+.Invertir img {
+filter: invert(150%);
+}
+
+.saturar img {
+filter: saturate(200%);
+}
+
+.Opacitat img {
+filter: opacity(30%);
+}
+
+.contenidor {
+overflow: hidden;
+}
+
+.fruita {
+    width: 200px;
+    height: 250px;
+    background-image: url(../img/cerezas.png\ copia.tiff);
+    background-repeat: no-repeat;
+    background-size: 200px 200px;
+}
+
+.superposat {
+    width: 200px;
+    height: 250px;
+}

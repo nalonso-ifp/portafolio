@@ -1,0 +1,298 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.cap {
+    height: 160px;
+    background: rgba(255, 255, 255, 0.642);
+}
+.stories {
+    height: 190px;
+    background: white;
+    padding: 35px;
+    text-align: center;
+}
+
+.entrades {
+
+    width: 1710px;
+    margin: 0 auto;
+    background: rgb(255, 255, 255);
+    overflow: hidden;
+}
+
+.foto {
+    width: 83px;
+    height: 83px;
+    border-radius: 50%;
+    background-size: 50%;
+    position: relative;
+
+}
+
+.foto:before {
+    content:"";
+    display: block;
+    height: 89px;
+    width: 89px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    z-index: -1;
+}
+
+
+.foto:after {
+    content:"";
+    display: block;
+    height: 95px;
+    width: 95px;
+    border-radius: 50%;
+    background: conic-gradient(red, blue, yellow, red);
+    position: absolute;
+    top: -6px;
+    left: -6px;
+    z-index: -2;}
+
+.nom {
+width: 83px;
+height: 24px;
+line-height: 24px;
+text-align: center;
+}
+
+.people {
+    height: 108px;
+    width: 83px;
+    display: inline-block;
+    margin: 0 20px;
+    opacity: 80%;
+}
+.people:hover {
+    opacity: 100%;
+}
+.Pedro {
+    background-image: url(../images/FotografiesLlistats/06pedro.jpg);
+    background-size: 100%;
+    background-position: 20% 20%;
+}
+.Daniela{
+    background-image: url(../images/FotografiesLlistats/22daniela.jpg);
+    background-size: 100%;
+    background-position: 20% 20%;
+}
+.Naroa {
+    background-image: url(../images/FotografiesLlistats/01naroa.jpg);
+    background-size: 100%;
+    background-position: 20% 20%;
+}
+.Max {
+    background-image: url(../images/FotografiesLlistats/08max.jpg);
+    background-size: 100%;
+    background-position: 20% 20%;
+}
+.Karina {
+    background-image: url(../images/FotografiesLlistats/13karina.jpg);
+    background-size: 100%;
+    background-position: 30% 30%;
+}
+.Paula {
+    background-image: url(../images/FotografiesLlistats/19paula.jpg);
+    background-size: 100%;
+    background-position: 20% 20%;
+}
+.Cristina {
+    background-image: url(../images/FotografiesLlistats/02cristina.jpg);
+    background-size: 100%;
+    background-position: 20% 20%;
+}
+.Silvana {
+    background-image: url(../images/FotografiesLlistats/17silvana.jpg);
+    background-size: 100%;
+    background-position: 20% 20%;
+}
+.Nerea {
+    background-image: url(../images/FotografiesLlistats/16nerea.jpg);
+    background-size: 100%;
+    background-position: 20% 20%;
+}
+.Noelia {
+    background-image: url(../images/FotografiesLlistats/21noelia.jpg);
+    background-size: 100%;
+    background-position: 20% 20%;
+}
+
+.imatge {
+    width: 536px;
+    height: 536px;
+    background-color: black;
+    background-image: url(../images/photogram_09.jpg);
+
+}
+.info {
+    height: 58px;
+    width: 506px;
+    background-color: rgb(255, 255, 255);
+    padding: 15px;
+}
+
+.entrada {
+    height: 624px;
+    width: 536px;
+    background-color: rgb(79, 183, 68);
+    margin: 17px;
+    float: left;
+}
+
+.e02 .imatge {
+    background-image: url(../images/photogram_12.jpg);
+}
+.e03 .imatge {
+    background-image: url(../images/photogram_14.jpg);
+}
+.e04 .imatge {
+    background-image: url(../images/photogram_19.jpg);
+}
+.e05 .imatge {
+    background-image: url(../images/photogram_20.jpg)
+}
+
+.e06 .imatge {
+background-image: url(../images/photogram_21.jpg);
+}
+
+.e07 .imatge {
+    background-image: url(../images/photogram_25.jpg);
+
+}
+.e08 .imatge {
+    background-image: url(../images/photogram_26.jpg);
+
+}
+.e09 .imatge {
+    background-image: url(../images/photogram_27.jpg);
+}
+
+.autor {
+    width: 46px;
+    height: 46px;
+    background-color: chartreuse;
+    border-radius: 50%; 
+    float: left;
+}
+
+.e01 .autor {
+    background: url(../images/FotografiesLlistats/13karina.jpg);
+background-size: cover;
+}
+.e02 .autor {
+    background: url(../images/FotografiesLlistats/13karina.jpg);
+background-size: cover;
+}
+.e03 .autor {
+    background: url(../images/FotografiesLlistats/13karina.jpg);
+background-size: cover;
+}
+.e04 .autor {
+    background: url(../images/FotografiesLlistats/13karina.jpg);
+background-size: cover;
+}
+.e05 .autor {
+    background: url(../images/FotografiesLlistats/13karina.jpg);
+background-size: cover;
+}
+.e06 .autor {
+    background: url(../images/FotografiesLlistats/13karina.jpg);
+background-size: cover;
+}
+.e07 .autor {
+    background: url(../images/FotografiesLlistats/13karina.jpg);
+background-size: cover;
+}
+.e08 .autor {
+    background: url(../images/FotografiesLlistats/13karina.jpg);
+background-size: cover;
+}
+.e09 .autor {
+    background: url(../images/FotografiesLlistats/13karina.jpg);
+background-size: cover;
+}
+
+.esquerra {    
+    height: 58px;
+    width: 50%;
+    text-align: bottom;
+    float: left;
+}
+.dreta {
+    height: 58px;
+    width: 50%;
+    float: left;
+}
+.nomautor {
+    margin: 0px 0px 0px 56px;
+    height: 28px;
+    font-weight: bold;
+}
+.horapubli {
+    margin: 0px 0px 0px 56px;
+    height: 28px;
+    color: black;
+}
+
+.hamburguesa {
+    width: 18px;
+    height: 28px;
+    float: right;
+    text-align: center;
+    line-height: 28px;
+}
+
+.like {
+    width: 28px;
+    height: 28px;
+    background-image: url(../images/photogram_05.jpg);
+    float: right;
+    background-size: cover;
+    background-position: 28px;
+}
+
+.hits {
+    width: 100px;
+    height: 18px;
+    float: right;
+    text-align: right;
+    margin: 0px 5px 0px 0px;
+    line-height: 28px;
+}
+ 
+.principal {
+    height: 28px;
+    width: 200px;
+    background: green;
+    margin: auto;
+}
+.principal li {
+    width: 26px;
+    height: 26px;
+    margin: 1px;
+    background-color: yellow;
+    list-style: none;
+    display: inline-block;
+}
+
+.home {
+    background-image: url(la05);
+    background-size: auto;
+    background-position: 32px;
+}
+
+.activity {
+    background-image: url(images/photogram_05.jpg);
+    background-size: cover;
+    background-position: 32px;
+}
